@@ -1032,13 +1032,18 @@
       color: #ffff;
     }
 
-    /* Floating WhatsApp Button */
-    .floating-whatsapp {
+  /* Floating Call & WhatsApp Buttons */
+    .floating-actions {
       position: fixed;
       bottom: 22px;
       right: 22px;
       z-index: 999;
-      background: var(--whatsapp);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .floating-btn {
       color: #ffffff;
       width: 58px;
       height: 58px;
@@ -1046,9 +1051,24 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      transition: var(--transition);
+    }
+
+    .floating-call {
+      background: var(--accent);
+      font-size: 1.45rem;
+      box-shadow: 0 10px 25px rgba(220, 38, 38, 0.45);
+    }
+
+    .floating-call:hover {
+      transform: scale(1.08);
+      background: var(--accent-hover);
+    }
+
+    .floating-whatsapp {
+      background: var(--whatsapp);
       font-size: 1.75rem;
       box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
-      transition: var(--transition);
     }
 
     .floating-whatsapp:hover {
@@ -1150,9 +1170,7 @@
         <a href="tel:+919220649795">
           <i class="fa-solid fa-phone"></i> +91 92206 49795
         </a>
-        <a href="https://wa.me/919220649795?text=Hello%20Suhan%20Second%20Hand%20Ac%20Sale%20And%20Purchase%2C%20I%20would%20like%20to%20inquire%20about%20buying%20or%20selling%20an%20AC." target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
-        </a>
+       
       </div>
     </div>
   </div>
@@ -1178,12 +1196,8 @@
       </nav>
 
       <div class="header-cta">
-        <a href="tel:+919220649795" class="btn btn-primary btn-sm">
-          <i class="fa-solid fa-phone"></i> +91 92206 49795
-        </a>
-        <a href="https://wa.me/919220649795?text=Hello%20Suhan%20Second%20Hand%20Ac%20Sale%20And%20Purchase%2C%20I%20need%20assistance%20with%20an%20AC." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
-          <i class="fa-brands fa-whatsapp"></i> WhatsApp
-        </a>
+    
+       
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -1629,17 +1643,26 @@
       </div>
     </div>
   </footer>
+<!-- Floating Call & WhatsApp Buttons -->
+  <div class="floating-actions">
+    <a
+      href="tel:+919220649795"
+      class="floating-btn floating-call"
+      aria-label="Call Suhan Second Hand Ac Sale And Purchase at +91 92206 49795"
+    >
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a
+      href="https://wa.me/919220649795?text=Hello%20Suhan%20Second%20Hand%20Ac%20Sale%20And%20Purchase%2C%20I%20would%20like%20to%20inquire%20about%20a%20second-hand%20AC."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-btn floating-whatsapp"
+      aria-label="Chat on WhatsApp with Suhan Second Hand Ac Sale And Purchase"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
 
-  <!-- Floating WhatsApp Button -->
-  <a
-    href="https://wa.me/919220649795?text=Hello%20Suhan%20Second%20Hand%20Ac%20Sale%20And%20Purchase%2C%20I%20would%20like%20to%20inquire%20about%20a%20second-hand%20AC."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="floating-whatsapp"
-    aria-label="Chat on WhatsApp with Suhan Second Hand Ac Sale And Purchase"
-  >
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
 
   <script>
     // Set Current Year
